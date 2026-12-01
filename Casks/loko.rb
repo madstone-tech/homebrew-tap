@@ -25,6 +25,10 @@ cask "loko" do
     skip "Auto-generated on release."
   end
 
+  # loko was renamed to ayida and gets no more releases, so GoReleaser no
+  # longer rewrites this file.
+  deprecate! date: "2026-12-01", because: "has been renamed to ayida", replacement_cask: "ayida"
+
   binary "loko"
 
   postflight do
